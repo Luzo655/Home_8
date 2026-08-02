@@ -17,11 +17,11 @@
 ## 📁 Структура проєкту
 
 ```text
-├── 📄 index.html          # Головна сторінка: Display, Box-sizing та Position
+├── 📄 index.html          # Головна сторінка
 ├── 📄 norm-reset.html     # Порівняльний експеримент: Normalize vs Reset
 ├── 📄 float-overflow.html # Практика з Float, Clear та Overflow
 ├── 📄 extra-float.html    # Додаткові задачі на макетування за допомогою Float
 ├── 🎨 styles/
-│   └── 📄 style.css       # Основні стилі проєкту
+│   └── 📄 style.css       # Тут стилі
 └── 🔤 fonts/
-    └── 📄 8bitoperator_jve.woff2 # Кастомний піксельний шрифт
+    └── 📄 8bitoperator_jve.woff2 # Тут хотів зі шрифтами поєксперементувати
