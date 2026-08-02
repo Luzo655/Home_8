@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 🚀 Delt — Практична робота з HTML & CSS
 
