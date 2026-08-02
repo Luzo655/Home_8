@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delta — Float & Overflow</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <a class="logo" href="index.html"><span class="logo__text">Delt</span></a>
+      <nav class="navigation">
+        <ul class="navigation__list">
+          <li class="navigation__item"><a class="navigation__link" href="index.html">Головна</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="norm-reset.html">Norm & Reset</a></li>
+          <li class="navigation__item"><a class="navigation__link navigation__link--active" href="float-overflow.html">Float & Overflow</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="extra-float.html">Float Tasks</a></li>
+        </ul>
+      </nav>
+      <a class="button" href="#">Почати</a>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="container cards-list">
+      
+      <!-- Завдання 5: Float & Clear -->
+      <section class="card">
+        <h3>5. Практика з Float та Clear</h3>
+        <div class="float-example">
+          <div class="float-box float-box--left">Float Left</div>
+          <p>Цей текст обтікає блок ліворуч. Float змушує елемент притискатися до одного з країв контейнера.</p>
+          <div class="clear-box">Clear Both (скасовує обтікання для цього елемента)</div>
+        </div>
+      </section>
+
+      <!-- Завдання 6: Overflow -->
+      <section class="card">
+        <h3>6. Експерименти з Overflow</h3>
+        <div class="overflow-grid">
+          <div class="overflow-box overflow-box--hidden">
+            <h4>overflow: hidden</h4>
+            <p>Текст, який не вміщується в блок, просто обрізається і приховується від користувача.</p>
+          </div>
+          <div class="overflow-box overflow-box--scroll">
+            <h4>overflow: scroll</h4>
+            <p>Текст, який не вміщується в блок, викликає появу смуги прокрутки всередині блоку.</p>
+          </div>
+          <div class="overflow-box overflow-box--auto">
+            <h4>overflow: auto</h4>
+            <p>Смуга прокрутки з'являється автоматично тільки тоді, коли вміст перевищує розмір контейнера.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+
+</html>

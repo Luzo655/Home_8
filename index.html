@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delta — Display & Positioning</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <a class="logo" href="index.html" aria-label="Головна сторінка">
+        <span class="logo__text">Delt</span>
+      </a>
+
+      <nav class="navigation" aria-label="Основна навігація">
+        <ul class="navigation__list">
+          <li class="navigation__item">
+            <a class="navigation__link navigation__link--active" href="index.html">Головна</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="norm-reset.html">Norm & Reset</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="float-overflow.html">Float & Overflow</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="extra-float.html">Float Tasks</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="button" href="#">Почати</a>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="container cards-list">
+      
+      <!-- Завдання 2 & 4: Block / Inline / Display / Box-sizing -->
+      <section class="card">
+        <h3>2 & 4. Display та Box-Sizing</h3>
+        <p>Нижче наведено експерименти з блоковими та інлайновими елементами:</p>
+        
+        <div class="demo-box demo-box--inline"><span>Inline</span></div>
+        <div class="demo-box demo-box--block"><div>Block</div></div>
+        <div class="demo-box demo-box--flex"><div>Flex Item 1</div><div>Flex Item 2</div></div>
+
+        <hr class="divider">
+
+        <h4>Порівняння Box-Sizing</h4>
+        <div class="box-comparison box-comparison--content">Content-box (200px + padding + border)</div>
+        <div class="box-comparison box-comparison--border">Border-box (200px total)</div>
+      </section>
+
+      <!-- Завдання 7: Positioning -->
+      <section class="card">
+        <h3>7. Позиціонування (Positioning)</h3>
+        
+        <div class="pos-container pos-container--relative">
+          <p><strong>Relative контейнер:</strong></p>
+          <div class="pos-box pos-box--static">Static (звичайний потік)</div>
+          <div class="pos-box pos-box--absolute">Absolute (прив'язаний до relative)</div>
+        </div>
+
+        <p class="note">
+          <strong>Sticky позиціонування:</strong> Шапка сайту вгорі має <code>position: sticky</code> і «липне» до верху екрана під час прокручування сторінки.
+        </p>
+      </section>
+
+    </div>
+  </main>
+</body>
+
+</html>

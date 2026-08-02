@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delta — Normalize & Reset</title>
+
+  <!-- Раскомментируйте один из файлов для эксперимента по ТЗ -->
+  <!-- <link rel="stylesheet" href="styles/normalize.css"> -->
+  <!-- <link rel="stylesheet" href="styles/reset.css"> -->
+
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <a class="logo" href="index.html"><span class="logo__text">Delt</span></a>
+      <nav class="navigation">
+        <ul class="navigation__list">
+          <li class="navigation__item"><a class="navigation__link" href="index.html">Головна</a></li>
+          <li class="navigation__item"><a class="navigation__link navigation__link--active" href="norm-reset.html">Norm & Reset</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="float-overflow.html">Float & Overflow</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="extra-float.html">Float Tasks</a></li>
+        </ul>
+      </nav>
+      <a class="button" href="#">Почати</a>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="container cards-list">
+      <section class="card">
+        <h3>3. Нормалізація та скидання стилів</h3>
+        
+        <article class="experiment-description">
+          <p>
+            <strong>Опис експерименту:</strong> Під час підключення <code>reset.css</code> всі дефолтні браузерні відступи (margins/paddings), розміри шрифтів заголовків та списки повністю скидаються до "нульового" стану, що вимагає стилізації кожного елемента з нуля.
+          </p>
+          <p>
+            Натомість <code>normalize.css</code> зберігає корисні дефолтні стилі браузера (наприклад, чітку ієрархію заголовків h1-h6 та відступи), але приводить їх до єдиного стандарту у всіх браузерах (Chrome, Firefox, Safari).
+          </p>
+        </article>
+      </section>
+    </div>
+  </main>
+</body>
+
+</html>

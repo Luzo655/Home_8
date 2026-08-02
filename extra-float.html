@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delta — Extra Float Tasks</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__container container">
+      <a class="logo" href="index.html"><span class="logo__text">Delt</span></a>
+      <nav class="navigation">
+        <ul class="navigation__list">
+          <li class="navigation__item"><a class="navigation__link" href="index.html">Головна</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="norm-reset.html">Norm & Reset</a></li>
+          <li class="navigation__item"><a class="navigation__link" href="float-overflow.html">Float & Overflow</a></li>
+          <li class="navigation__item"><a class="navigation__link navigation__link--active" href="extra-float.html">Float Tasks</a></li>
+        </ul>
+      </nav>
+      <a class="button" href="#">Почати</a>
+    </div>
+  </header>
+
+  <main class="content">
+    <div class="container cards-list">
+      <section class="card">
+        <h3>Додаткове завдання (Виключно Float + Margin)</h3>
+        
+        <h4>1. Один ліворуч, один праворуч</h4>
+        <div class="extra-task clearfix">
+          <div class="fl-left">Left</div>
+          <div class="fl-right">Right</div>
+        </div>
+
+        <h4>2. Один ліворуч, кілька праворуч</h4>
+        <div class="extra-task clearfix">
+          <div class="fl-left">Left</div>
+          <div class="fl-right">Right 1</div>
+          <div class="fl-right">Right 2</div>
+        </div>
+
+        <h4>3. Два ліворуч, два праворуч</h4>
+        <div class="extra-task clearfix">
+          <div class="fl-left">Left 1</div>
+          <div class="fl-left">Left 2</div>
+          <div class="fl-right">Right 1</div>
+          <div class="fl-right">Right 2</div>
+        </div>
+
+        <h4>4. Три праворуч (два один під одним)</h4>
+        <div class="extra-task clearfix">
+          <div class="fl-right fl-clear-right">Right Top</div>
+          <div class="fl-right">Right Bottom</div>
+          <div class="fl-right">Right Side</div>
+        </div>
+
+        <h4>5. Три по центру (два один під одним)</h4>
+        <div class="extra-task extra-task--center clearfix">
+          <div class="fl-center-wrapper">
+            <div class="fl-left fl-clear-left">Center Top</div>
+            <div class="fl-left">Center Bottom</div>
+            <div class="fl-left">Center Side</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+
+</html>
